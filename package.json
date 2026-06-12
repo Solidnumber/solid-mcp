@@ -1,0 +1,72 @@
+{
+  "name": "@solidnumber/mcp",
+  "version": "1.1.0",
+  "description": "Receipt-backed ACID for AI agents. 169 agent-attraction verbs (aggregate / explain / preview / suggest / transaction / receipt / revert / subscribe + more) + 45 platform tools. Same registry projected to CLI / WebMCP / UCP / MCP stdio. AI-first.",
+  "type": "module",
+  "main": "src/comprehensive-index.js",
+  "bin": {
+    "solid-mcp": "src/comprehensive-index.js"
+  },
+  "files": [
+    "src/comprehensive-index.js",
+    "src/agent-verb-bridge.js",
+    "src/cli-verb-tools.js",
+    "src/customer-instance-tools.js",
+    "src/docs-tools.js",
+    "src/mcp-names.js",
+    "src/skb-tools.js",
+    "src/vibe-tools.js",
+    "src/lib/outbound-headers.js",
+    "generated-tools.json",
+    "README.md",
+    "LICENSE"
+  ],
+  "keywords": [
+    "mcp",
+    "model-context-protocol",
+    "claude",
+    "claude-desktop",
+    "cursor",
+    "cline",
+    "windsurf",
+    "codex",
+    "ai-agents",
+    "agent-attraction",
+    "receipt",
+    "rollback",
+    "acid-for-agents",
+    "solidnumber",
+    "verb-registry"
+  ],
+  "homepage": "https://solidnumber.com/docs/mcp",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/Adam-Camp-King/solid-mcp-server.git"
+  },
+  "author": "Solid# <sales@solidnumber.com>",
+  "license": "BSL-1.1",
+  "scripts": {
+    "start": "node src/comprehensive-index.js",
+    "dev": "node --watch src/comprehensive-index.js",
+    "start:legacy": "node src/index.js",
+    "start:http": "node src/comprehensive-http-server.js",
+    "generate": "node scripts/generate-tools.js",
+    "build": "node scripts/build-mcp-server.js",
+    "rebuild": "npm run generate && npm run build",
+    "test": "node --test src/__tests__/*.test.js",
+    "audit:tenant-isolation": "node --test src/__tests__/tenant-isolation.test.js",
+    "audit:tag-stable": "node scripts/tag-stable-tools.js"
+  },
+  "dependencies": {
+    "@modelcontextprotocol/sdk": "^1.0.4",
+    "cors": "^2.8.5",
+    "express": "^4.21.2",
+    "node-fetch": "^3.3.2"
+  },
+  "engines": {
+    "node": ">=18"
+  },
+  "publishConfig": {
+    "access": "public"
+  }
+}

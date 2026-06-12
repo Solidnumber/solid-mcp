@@ -1,0 +1,33 @@
+{
+  "name": "SolidNumber",
+  "display_name": "SolidNumber \u2014 AI Business Infrastructure",
+  "version": "1.0.0",
+  "description": "608 MCP tools for running businesses with AI. 14 trained AI agents (backed by 102 background workers) handle CRM, marketing, sales, inventory, payments, and customer service across 45+ industries.",
+  "author": {
+    "name": "SolidNumber, Inc.",
+    "url": "https://solidnumber.com",
+    "email": "sales@solidnumber.com"
+  },
+  "repository": "https://github.com/Solidnumber/solid-mcp",
+  "homepage": "https://solidnumber.com",
+  "categories": [
+    "business",
+    "crm",
+    "marketing",
+    "ai-agents",
+    "multi-tenant"
+  ],
+  "tags": [
+    "ai-agents",
+    "crm",
+    "business-automation",
+    "multi-tenant",
+    "saas",
+    "mcp",
+    "608-tools"
+  ],
+  "icon": "https://solidnumber.com/icon.png",
+  "license": "Proprietary",
+  "runtime": "node",
+  "min_node_version": "18"
+}

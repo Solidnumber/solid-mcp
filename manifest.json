@@ -1,0 +1,68 @@
+{
+  "manifest_version": "0.2",
+  "name": "solid-mcp",
+  "display_name": "Solid#",
+  "version": "1.1.0",
+  "description": "Run a real business from Claude: CRM, payments, websites, inventory, scheduling, and analytics — receipt-backed and tenant-scoped.",
+  "long_description": "Solid# is AI business infrastructure. This bundle connects Claude Desktop to your Solid# company with a tenant-scoped API key.\n\nWhat Claude can do once connected:\n\n- Build and publish website pages that go live on your domain\n- Search your business knowledge base and company profile\n- Manage the CRM: contacts, deals, tasks, notes, campaigns\n- Check inventory, orders, scheduling, and live business analytics\n- Create payment links — financial actions always preview first and require explicit confirmation, so money never moves on AI judgment alone\n\nEvery write goes through the platform dispatcher: pre-flight checks, audit rows, receipts, and rollback are built in. 14 trained AI agents and 102 background workers run the business around the clock; this bundle gives Claude a safe, audited control surface over it.\n\nGet an API key: sign in at https://app.solidnumber.com → Settings → API Keys. Prefer OAuth instead of an API key? Use the remote connector at https://api.solidnumber.com/mcp/connector (claude.ai → Settings → Connectors → Add custom connector).",
+  "author": {
+    "name": "Solid#",
+    "email": "sales@solidnumber.com",
+    "url": "https://solidnumber.com"
+  },
+  "homepage": "https://solidnumber.com",
+  "documentation": "https://solidnumber.com/docs",
+  "support": "https://solidnumber.com/contact",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/Solidnumber/solid-mcp"
+  },
+  "icon": "icon.png",
+  "server": {
+    "type": "node",
+    "entry_point": "src/comprehensive-index.js",
+    "mcp_config": {
+      "command": "node",
+      "args": ["${__dirname}/src/comprehensive-index.js"],
+      "env": {
+        "SOLID_API_KEY": "${user_config.api_key}",
+        "SOLID_API_URL": "${user_config.api_url}"
+      }
+    }
+  },
+  "user_config": {
+    "api_key": {
+      "type": "string",
+      "title": "Solid# API Key",
+      "description": "Tenant-scoped API key from app.solidnumber.com → Settings → API Keys. All tool calls are bound to this key's company.",
+      "sensitive": true,
+      "required": true
+    },
+    "api_url": {
+      "type": "string",
+      "title": "API URL",
+      "description": "Solid# API base URL. Leave the default unless you self-host.",
+      "default": "https://api.solidnumber.com",
+      "required": false
+    }
+  },
+  "compatibility": {
+    "platforms": ["darwin", "win32", "linux"],
+    "runtimes": {
+      "node": ">=18"
+    }
+  },
+  "keywords": [
+    "business",
+    "crm",
+    "payments",
+    "ecommerce",
+    "websites",
+    "inventory",
+    "scheduling",
+    "analytics",
+    "ai-agents",
+    "automation"
+  ],
+  "license": "Proprietary"
+}

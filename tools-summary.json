@@ -1,0 +1,322 @@
+{
+  "total_tools": 608,
+  "total_categories": 36,
+  "categories": [
+    {
+      "name": "Other",
+      "tool_count": 142,
+      "sample_tools": [
+        ".",
+        "AIChatIntegration.analytics",
+        "post_AIChatIntegration.end-session.by_session_id"
+      ]
+    },
+    {
+      "name": "ADA Orchestrator",
+      "tool_count": 15,
+      "sample_tools": [
+        "post_ada.chat",
+        "ada.communications",
+        "post_ada.communications"
+      ]
+    },
+    {
+      "name": "AI Agents",
+      "tool_count": 24,
+      "sample_tools": [
+        "agents",
+        "agents.analytics",
+        "agents.approvals"
+      ]
+    },
+    {
+      "name": "Analytics",
+      "tool_count": 6,
+      "sample_tools": [
+        "analytics.churn-prediction",
+        "analytics.cohort-analysis",
+        "analytics.dashboard"
+      ]
+    },
+    {
+      "name": "Authentication",
+      "tool_count": 1,
+      "sample_tools": [
+        "post_auth.register"
+      ]
+    },
+    {
+      "name": "Billing & Subscriptions",
+      "tool_count": 4,
+      "sample_tools": [
+        "billing.health",
+        "post_billing.payment-method",
+        "post_billing.signup"
+      ]
+    },
+    {
+      "name": "Shopping Cart",
+      "tool_count": 1,
+      "sample_tools": [
+        "post_cart.items"
+      ]
+    },
+    {
+      "name": "AI Chat",
+      "tool_count": 1,
+      "sample_tools": [
+        "post_chat."
+      ]
+    },
+    {
+      "name": "Content Management",
+      "tool_count": 11,
+      "sample_tools": [
+        "cms.blog.posts",
+        "post_cms.blog.posts",
+        "cms.blog.posts.slug.by_slug"
+      ]
+    },
+    {
+      "name": "Console",
+      "tool_count": 26,
+      "sample_tools": [
+        "post_console.ada.chat",
+        "console.admin.dashboard",
+        "post_console.admin.lock"
+      ]
+    },
+    {
+      "name": "CRM System",
+      "tool_count": 103,
+      "sample_tools": [
+        "crm.campaigns",
+        "post_crm.campaigns",
+        "post_crm.campaigns.by_campaign_id.send"
+      ]
+    },
+    {
+      "name": "Dashboard",
+      "tool_count": 8,
+      "sample_tools": [
+        "dashboard.chart-data",
+        "dashboard.customers",
+        "dashboard.metrics-cards"
+      ]
+    },
+    {
+      "name": "Domain Management",
+      "tool_count": 5,
+      "sample_tools": [
+        "post_domains.add",
+        "domains.health",
+        "domains.list.by_company_id"
+      ]
+    },
+    {
+      "name": "Order Fulfillment",
+      "tool_count": 1,
+      "sample_tools": [
+        "post_fulfillment.dispatch"
+      ]
+    },
+    {
+      "name": "Inventory Management",
+      "tool_count": 4,
+      "sample_tools": [
+        "post_inventory-usage.",
+        "post_inventory.expiration.check",
+        "inventory.expiration.stats"
+      ]
+    },
+    {
+      "name": "LLM Providers",
+      "tool_count": 7,
+      "sample_tools": [
+        "llm-providers",
+        "post_llm-providers",
+        "llm-providers.available.list"
+      ]
+    },
+    {
+      "name": "Warehouse Locations",
+      "tool_count": 5,
+      "sample_tools": [
+        "locations.",
+        "post_locations.",
+        "locations.by_location_id"
+      ]
+    },
+    {
+      "name": "MCP Tools",
+      "tool_count": 48,
+      "sample_tools": [
+        "post_mcp.backup.create",
+        "mcp.backup.list.by_tenant_id",
+        "post_mcp.backup.restore"
+      ]
+    },
+    {
+      "name": "Merchant Configuration",
+      "tool_count": 8,
+      "sample_tools": [
+        "merchant.categories",
+        "post_merchant.categories",
+        "merchant.config"
+      ]
+    },
+    {
+      "name": "System Monitoring",
+      "tool_count": 7,
+      "sample_tools": [
+        "monitoring.alerts.active",
+        "monitoring.dashboard.summary",
+        "post_monitoring.errors.log"
+      ]
+    },
+    {
+      "name": "Onboarding",
+      "tool_count": 11,
+      "sample_tools": [
+        "onboarding.analytics.funnel",
+        "post_onboarding.billing",
+        "onboarding.config.by_config_id"
+      ]
+    },
+    {
+      "name": "Order Management",
+      "tool_count": 9,
+      "sample_tools": [
+        "post_orders.",
+        "post_orders.applyExtras",
+        "post_orders.calculateTotals"
+      ]
+    },
+    {
+      "name": "Payment Links",
+      "tool_count": 6,
+      "sample_tools": [
+        "payment-links.",
+        "post_payment-links.create",
+        "post_payment-links.mark-paid"
+      ]
+    },
+    {
+      "name": "Payments",
+      "tool_count": 3,
+      "sample_tools": [
+        "post_payments.charge",
+        "post_payments.refund",
+        "post_payments.webhooks.chargeback"
+      ]
+    },
+    {
+      "name": "Performance Monitoring",
+      "tool_count": 14,
+      "sample_tools": [
+        "performance.alerts",
+        "post_performance.alerts",
+        "put_performance.alerts.by_alert_id"
+      ]
+    },
+    {
+      "name": "Point of Sale",
+      "tool_count": 10,
+      "sample_tools": [
+        "post_pos.cards.charge",
+        "post_pos.cards.tokenize",
+        "pos.events"
+      ]
+    },
+    {
+      "name": "Payment Processors",
+      "tool_count": 18,
+      "sample_tools": [
+        "processors.",
+        "post_processors.connect",
+        "processors.connected"
+      ]
+    },
+    {
+      "name": "Product Management",
+      "tool_count": 6,
+      "sample_tools": [
+        "products.",
+        "post_products.",
+        "products.catalog"
+      ]
+    },
+    {
+      "name": "Sandbox Environment",
+      "tool_count": 8,
+      "sample_tools": [
+        "sandbox.diff",
+        "sandbox.enabled",
+        "post_sandbox.enabled"
+      ]
+    },
+    {
+      "name": "Security",
+      "tool_count": 19,
+      "sample_tools": [
+        "post_security.2fa.disable",
+        "post_security.2fa.enable",
+        "security.2fa.status.by_user_id"
+      ]
+    },
+    {
+      "name": "Social Media",
+      "tool_count": 26,
+      "sample_tools": [
+        "social.accounts",
+        "social.accounts.my-accounts",
+        "social.accounts.shared-accounts"
+      ]
+    },
+    {
+      "name": "Stock Management",
+      "tool_count": 6,
+      "sample_tools": [
+        "post_stock.adjustments",
+        "stock.adjustments",
+        "stock.levels"
+      ]
+    },
+    {
+      "name": "SuperAdmin - Platform Management",
+      "tool_count": 23,
+      "sample_tools": [
+        "superadmin.analytics",
+        "post_superadmin.auth.login",
+        "superadmin.companies"
+      ]
+    },
+    {
+      "name": "Token Usage & Billing",
+      "tool_count": 5,
+      "sample_tools": [
+        "tokens.analytics",
+        "tokens.budget",
+        "tokens.cost-summary"
+      ]
+    },
+    {
+      "name": "Product Variants",
+      "tool_count": 10,
+      "sample_tools": [
+        "variants.attributes",
+        "post_variants.attributes",
+        "patch_variants.attributes.by_attribute_id"
+      ]
+    },
+    {
+      "name": "Webhooks",
+      "tool_count": 7,
+      "sample_tools": [
+        "post_webhooks.billing.stripe",
+        "post_webhooks.meta.orders.create",
+        "post_webhooks.shopify.inventory.update"
+      ]
+    }
+  ]
+}
